@@ -2,6 +2,10 @@
 
 Companion lab for *Forward Deployed AI Engineering* (third edition): interview prep, case studies, system design, and Claude for forward deployed engineering. By AI Engineering Insider.
 
+<img width="1241" height="1754" alt="FDE-v3-combined-1-16_page-0001" src="https://github.com/user-attachments/assets/5a493551-852b-4122-8509-eba77fadb5a6" />
+
+Guide Link: https://shop.beacons.ai/aiengineeringinsider/9e9d6725-9511-41a2-afd8-9b07d6e307a4
+
 Source: https://github.com/aiengineeringinsider/forward-deployed-engineer-lab
 
 This lab replaces the older `fde-2026-companion` repository. It has everything that the book tells you to build, in a form that you can run.
